@@ -5,7 +5,7 @@ from solution import group_anagrams
 class TestAnagramGrouping(unittest.TestCase):
 
     def test_basic_example(self):
-        """Prueba el ejemplo proporcionado en el documento [cite: 47]"""
+        """Prueba del ejemplo proporcionado en el documento"""
         input_data = ["eat", "tea", "tan", "ate", "nat", "bat"]
         # El orden de las sublistas puede variar, por eso verificamos la longitud
         result = group_anagrams(input_data)
